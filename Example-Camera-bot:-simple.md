@@ -233,7 +233,7 @@ User (to Cambot):
 Yes!
 --------------------------------------------------------------------------------
 Cambot (to User):
-The total number of person at 14-01-2025T14:51 is 6.
+The total number of persons at 14-01-2025T14:51 is 6.
 
 
 ```
